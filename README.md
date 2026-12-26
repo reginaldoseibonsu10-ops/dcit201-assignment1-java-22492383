@@ -2,7 +2,7 @@
 
 - **Name:** REGINALD FIIFI OSEI-BONSU
 - **Student ID:** 22492383
-- **Repository:** https://github.com/YOUR_USERNAME/dcit201-assignment1-java-YOUR_STUDENT_ID
+- **Repository:** https://github.com/reginaldoseibonsu10-ops/dcit201-assignment1-java-22492383
 
 Requires JDK 17 or newer.
 
